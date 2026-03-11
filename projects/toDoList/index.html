@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do-List</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+        <img src="task.png" alt="">
+            <h2>Tasks</h2> 
+        <!-- <div class="stats-container">
+         <h2>Keep it UP</h2>
+         
+
+        </div> -->
+        
+        
+    </header>
+
+<nav>
+   <div class="to-do-list">
+    
+    <button type="submit" id="butt">Add</button>
+    <input type="text" class="input-box" placeholder="Make Your To-Do-List " style="color: beige;">
+    </div>
+    <div id="list-cont">
+    <ul id="task-cont">
+    <!-- <li>
+        <i class="fa-solid fa-trash"></i>
+    </li> -->
+    
+     </ul> 
+    <div class="delete">
+       <button> <i class="fa-solid fa-trash"></i></button>
+    </div>
+
+    </div>
+</div>
+</nav>
+ <script>
+    const inputBox=document.querySelector(".input-box")
+    const btn=document.querySelector("#butt")
+    const container1=document.querySelector(".container")
+    const taskContent=document.querySelector("#task-cont")
+     const dlt=document.querySelector(".delete")
+    function addTask(){
+    btn.addEventListener("click",()=>{
+      if(inputBox.value==""){
+        alert("Please Enter Your Task")
+      }
+      else{  
+        //  let li=document.createAttribute("li")
+        taskContent.innerHTML=inputBox.value
+        container1.appendChild(taskContent)
+    }
+    
+    });
+   inputBox.value=""
+   
+     dlt.addEventListener("click",()=>{
+        taskContent.innerHTML=""
+     })
+   
+
+}
+addTask();
+
+</script>
+</body>
+</html>

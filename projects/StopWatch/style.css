@@ -1,0 +1,30 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full screen vertical center */
+    background-image: linear-gradient(to right, rgb(24, 24, 24),black,rgb(21, 20, 20));
+}
+  
+  .btn,.stopbtn{
+    padding: 20px 30px;
+    font-size: 20px;
+    margin-top: 200px;                                                                                                                                                                                                                                           px 50px 75px 100px;
+    margin-right: 50px;
+    border-radius: 50%;
+    color:white;
+    background-color: black;
+    border:none;
+    outline: none;
+    cursor: pointer;
+}
+.clock{
+    color: white;
+    font-size:100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }

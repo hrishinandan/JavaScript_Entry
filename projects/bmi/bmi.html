@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BMI Calculator</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="bmi-section">
+      <div class="age">
+        Age: <input type="text" id="age" placeholder="Enter Age" />
+        <br />
+      </div>
+
+      <div class="gender-section">
+        Sex:
+        <input type="radio" id="male" name="gender" value="male" />
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" />
+        <label for="female">Female</label>
+        <br />
+      </div>
+
+      <div class="body-weight">
+        Weight (kg):
+        <input type="text" id="weight" placeholder="Enter weight in kg" />
+      </div>
+
+      <div class="height">
+        Height (cm):
+        <input type="text" id="height" placeholder="Enter height in cm" />
+      </div>
+
+      <button id="calculateBtn">Calculate</button>
+
+    <div id="Bmi_result"></div>
+    </div>
+  </div>
+
+  <script>
+    const button = document.getElementById("calculateBtn");
+
+    button.addEventListener("click",()=>{
+        const weight=document.getElementById("weight");
+        const height=document.getElementById("height");
+    
+       const meter=weight*100
+       const bmi_result1=weight/meter ** meter
+       
+       let status=" "
+
+      if (bmi_result1 < 18.5) status = "Underweight";
+      else if (bmi_result1 < 25) status = "Normal";
+      else if (bmi_result1 < 30) status = "Overweight";
+      else status = "Obese";
+      
+      console.log(bmi_result1)
+      const Bmi_result=document.getElementById("#bmi_result")
+      
+      Bmi_result.innerHTML=bmi_result1 
+
+      console.log("hii")
+      
+   })
+
+  </script>
+</body>
+
+</html>

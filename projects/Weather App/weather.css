@@ -1,0 +1,98 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: monospace;
+}
+
+body {
+    background-image: url("images/body-img3.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: rgb(39, 53, 66);
+
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+    padding: 4rem;
+    box-sizing: border-box;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+input {
+    padding: 1rem;
+    height: 60px;
+    background: none;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 40px;
+    color: rgb(176, 120, 120);
+    cursor: pointer;
+}
+
+input:hover {
+    background-color: white;
+}
+
+button {
+    height: 60px;
+    background: none;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 40px;
+    margin-left: 20px;
+    cursor: pointer;
+    padding: 1rem;
+}
+
+.weather {
+    background-color: rgba(67, 68, 69, 0.7);
+    color: white;
+    padding: 2rem;
+    border-radius: 20px;
+    width: 90%;
+    /* max-width: 600px; */
+    height: 100%; /* takes full height of remaining space */
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1.5rem;
+    box-sizing: border-box;
+    flex: 1; /* grow to fill available vertical space */
+}
+.cl-img{
+    
+       position: relative;
+       top: 0;
+        left: 0;
+        width: 150px;
+        height: auto;
+        z-index: 0px;
+        /* opacity: 0.5; optional */
+         margin-right: 400px;
+        }
+/* .details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+   padding: 2rem;
+}
+
+.col2{display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: right;
+   padding: 2rem;
+
+} */
