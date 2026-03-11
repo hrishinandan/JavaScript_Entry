@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        Random Name Generator
+    </h1>  
+    <button>CLICK ME</button>
+      <div class="name">
+      </div>
+      <div class="email"></div>
+      <div class="country"></div>
+   <script>
+          const btn=document.querySelector("button")
+          async function randomName(){
+           const res=await fetch("https://randomuser.me/api/")
+           const data=await res.json();
+           console.log(data)
+           const user = data.results[0];
+          
+            const  firstName=(`${user.name.first}`)
+            const lastName= (`${user.name.last}`)  
+           document.querySelector(".name").innerHTML ="Name- "+firstName +" "+ lastName
+        //    document.querySelector(".email").innerHTML=user.email
+        document.querySelector(".email").innerHTML="Email-id"+user.email      
+        document.querySelector(".country").innerHTML="Country-"+user.location.country
+    
+    }
+
+     btn.addEventListener("click",()=>{
+         console.log("button clicked")
+        alert("Loading")
+         setTimeout(() =>{
+         randomName()
+        },1000);
+        })
+          
+    </script>
+</body>
+</html>
